@@ -20,6 +20,25 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 
 ## Hardware and Infrastructure
 
+| Hardware | Purpose |
+|---|---|
+| UniFi Cloud Gateway Ultra | Routing, firewall management, and network security |
+| UniFi Switch Lite 8 PoE | Managed Ethernet switching and VLAN assignment |
+| UniFi U6 Plus | Wireless connectivity across multiple VLANs |
+| Primary Windows Desktop | Network administration and virtualization |
+| Secondary Windows Desktop | Trusted network endpoint |
+| Dell Inspiron 15 3520 | Planned Ubuntu HomeLab host |
+
+### Software and Virtualization
+
+| Software | Purpose |
+|---|---|
+| UniFi Network | Network management and monitoring |
+| VMware Workstation | Virtual machine management |
+| Kali Linux | Cybersecurity and penetration testing |
+| Ubuntu | Planned HomeLab operating system |
+| VulnHub | Planned vulnerable practice machines |
+
 ## Network Topology
 
 ## VLAN Configuration
