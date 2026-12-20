@@ -77,7 +77,7 @@ Through this implementation, I also learned the importance
 of firewall policy precedence, stateful traffic inspection,
 source and destination filtering, and the principle of
 least privilege.
-![image-alt](image_url)
+![image-alt](https://github.com/LosCompadresTech/unifi-network-security-homelab/blob/main/Screenshot%202026-12-20%20112153.png?raw=true)
 
 ## Administrative Access Control
 
