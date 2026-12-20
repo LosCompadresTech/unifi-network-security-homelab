@@ -42,6 +42,8 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 ## Network Topology
 
 ![image-alt](https://github.com/LosCompadresTech/unifi-network-security-homelab/blob/main/unifi-network-topology.png?raw=true)
+![image-alt](https://github.com/LosCompadresTech/unifi-network-security-homelab/blob/main/Screenshot%202026-12-20%20101558.png?raw=true)
+
 
 ## VLAN Configuration
 
