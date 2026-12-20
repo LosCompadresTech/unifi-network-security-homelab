@@ -57,6 +57,7 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 | HomeLab | 100 | HomeLab Zone | Isolated cybersecurity lab |
 
 > Internal subnet addresses have been redacted for privacy and security purposes.
+![image-alt](https://github.com/LosCompadresTech/unifi-network-security-homelab/blob/main/Screenshot%202026-12-20%20110731.png?raw=true)
 
 
 ## Zone-Based Firewall
