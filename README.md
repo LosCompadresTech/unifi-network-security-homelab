@@ -78,6 +78,30 @@ and return traffic affect network communication.
 
 ## Administrative Access Control
 
+While testing my network, I discovered that both desktops
+could access the UniFi login page because they belonged
+to the same Trusted VLAN.
+
+I created two firewall policies to restrict local
+management access. The first policy allows my primary
+desktop to access management ports 22, 80, 443, and 8443
+using TCP/UDP. The second policy blocks other devices in
+the Trusted Zone from accessing those ports.
+
+My reason for restricting management access to one authorized
+device was to reduce unnecessary exposure and limit access
+to the network management interface.
+
+To verify the configuration, I entered the gateway IP
+address into the browser on my secondary desktop and
+confirmed that the login page no longer loaded. I then
+tested my primary desktop and confirmed that it still
+had access.
+| Priority | Source | Destination | Ports | Action |
+|---|---|---|---|---|
+| 1 | Primary desktop | Gateway | 22, 80, 443, 8443 | Allow |
+| 2 | Trusted Zone (Any) | Gateway | 22, 80, 443, 8443 | Block |
+
 ## Security Validation
 
 ## Challenges and Troubleshooting
