@@ -102,7 +102,7 @@ had access.
 | 1 | Primary desktop | Gateway | 22, 80, 443, 8443 | Allow |
 | 2 | Trusted Zone (Any) | Gateway | 22, 80, 443, 8443 | Block |
 
-![image-alt](image_https://github.com/LosCompadresTech/unifi-network-security-homelab/blob/main/Screenshot%202026-12-20%20115041.png?raw=true)
+![image-alt](https://github.com/LosCompadresTech/unifi-network-security-homelab/blob/main/Screenshot%202026-12-20%20115041.png?raw=true)
 
 ## Security Validation
 
