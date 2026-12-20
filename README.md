@@ -62,21 +62,20 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 
 ## Zone-Based Firewall
 
-I created custom security zones to organize my VLANs according
-to their trust levels and simplify firewall policy management.
+I created custom security zones to better organize my VLANs
+and make firewall management easier to understand.
 
-Inter VLAN communication is restricted to reduce the risk of
-lateral movement and help contain potential security incidents
-within an affected network.
+My main reason for restricting communication between VLANs
+was security. If a device becomes compromised, I want to
+limit the impact on other parts of my network.
 
-Instead of blocking all gateway traffic, I restricted access
-to specific administrative ports (22, 80, 443, and 8443) while
-preserving essential network services such as DNS and DHCP.
+I restricted specific gateway ports instead of blocking
+all gateway traffic because devices still need essential
+services such as DHCP and DNS.
 
-Through this implementation, I also learned the importance
-of firewall policy precedence, stateful traffic inspection,
-source and destination filtering, and the principle of
-least privilege.
+While configuring these policies, I learned how firewall
+rule order, source and destination zones, port filtering,
+and return traffic affect network communication.
 ![image-alt](https://github.com/LosCompadresTech/unifi-network-security-homelab/blob/main/Screenshot%202026-12-20%20112153.png?raw=true)
 
 ## Administrative Access Control
