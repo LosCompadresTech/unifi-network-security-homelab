@@ -47,6 +47,18 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 
 ## VLAN Configuration
 
+| Network | VLAN ID | Security Zone | Purpose |
+|---|---|---|---|
+| Management | 1 | Internal | Network infrastructure management |
+| Guest | 50 | Hotspot | Guest wireless access |
+| Household | 25 | Secure Zone | Personal wireless devices |
+| IoT | 30 | Untrusted Zone | Smart home devices |
+| Trusted | 20 | Trusted Zone | Personal desktop computers |
+| HomeLab | 100 | HomeLab Zone | Isolated cybersecurity lab |
+
+> Internal subnet addresses have been redacted for privacy and security purposes.
+
+
 ## Zone-Based Firewall
 
 ## Administrative Access Control
