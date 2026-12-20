@@ -119,6 +119,16 @@ of how firewall policies affect network communication.
 I also wanted to ensure that the security restrictions did
 not interfere with essential network services such as DHCP,
 DNS, and normal internet connectivity.
+| Test | Expected Result | Actual Result | Status |
+|---|---|---|---|
+| Primary PC to UniFi | Allowed | Allowed | Pass |
+| Secondary PC to UniFi | Blocked | Blocked | Pass |
+| Household phone to UniFi | Blocked | Blocked | Pass |
+| Household phone to Internet | Allowed | Allowed | Pass |
+| IoT to UniFi | Blocked | Pending | Not tested |
+| Guest to UniFi | Blocked | Pending | Not tested |
+| HomeLab to Internet | Blocked | Pending | Not tested |
+| Inter-VLAN isolation | Blocked | Pending | Not fully tested |
 
 ## Challenges and Troubleshooting
 
