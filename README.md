@@ -162,4 +162,30 @@ experience, and there is still more for me to learn.
 
 ## Skills Demonstrated
 
+### Networking
+- VLAN configuration and network segmentation
+- IPv4 addressing and subnetting
+- DHCP configuration
+- Managed switch configuration
+- Access and trunk port configuration
+- Wireless network segmentation
+
+### Network Security
+- Zone-based firewall configuration
+- Inter-VLAN traffic filtering
+- TCP/UDP port-based filtering
+- Firewall policy precedence
+- Stateful firewall concepts
+- Management-plane protection
+- Principle of least privilege
+- Geographic traffic filtering
+
+### Troubleshooting and Documentation
+- Network connectivity testing using ICMP
+- Browser-based management access testing
+- Firewall policy validation and hit counter analysis
+- Network topology documentation
+- Technical documentation using Markdown
+- GitHub version control
+
 ## Future Improvements
