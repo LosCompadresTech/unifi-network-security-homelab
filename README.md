@@ -69,9 +69,7 @@ My main reason for restricting communication between VLANs
 was security. If a device becomes compromised, I want to
 limit the impact on other parts of my network.
 
-I restricted specific gateway ports (22, 80, 443, and 8443) instead of blocking
-all gateway traffic because devices still need essential
-services such as DHCP and DNS.
+I restricted access to gateway management ports (22, 80, 443, and 8443) instead of blocking all gateway traffic. This prevents unauthorized access to the management interface while allowing essential network services such as DHCP and DNS to continue functioning.
 
 While configuring these policies, I learned how firewall
 rule order, source and destination zones, port filtering,
