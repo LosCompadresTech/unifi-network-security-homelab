@@ -16,7 +16,7 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 - Learn how zone based firewall policies work by controlling communication between VLANs and restricting unauthorized access.
 - Implement the principle of least privilege by allowing only my primary desktop to access the local UniFi management interface.
 - Establish an isolated HomeLab environment for future vulnerability testing without exposing my personal devices or production home network.
-- Develop hands-on experience in network configuration, security implementation, validation, and troubleshooting.
+- Develop hands on experience in network configuration, security implementation, validation, and troubleshooting.
 
 ## Hardware and Infrastructure
 
