@@ -171,8 +171,8 @@ experience, and there is still more for me to learn.
 - Wireless network segmentation
 
 ### Network Security
-- Zone-based firewall configuration
-- Inter-VLAN traffic filtering
+- Zone based firewall configuration
+- Inter VLAN traffic filtering
 - TCP/UDP port-based filtering
 - Firewall policy precedence
 - Stateful firewall concepts
@@ -182,10 +182,26 @@ experience, and there is still more for me to learn.
 
 ### Troubleshooting and Documentation
 - Network connectivity testing using ICMP
-- Browser-based management access testing
+- Browser based management access testing
 - Firewall policy validation and hit counter analysis
 - Network topology documentation
 - Technical documentation using Markdown
 - GitHub version control
 
 ## Future Improvements
+
+This project is an ongoing learning experience that I plan
+to expand as I develop my networking and cybersecurity skills.
+
+### Planned Improvements
+
+- Install Ubuntu on a dedicated laptop for HomeLab use.
+- Deploy vulnerable practice machines within HomeLab VLAN 100.
+- Configure controlled access between Kali Linux and the
+  isolated HomeLab environment.
+- Complete inter VLAN isolation and connectivity testing.
+- Implement centralized logging and network monitoring.
+- Explore intrusion detection and prevention systems.
+- Improve VLAN naming, IP addressing, and network organization.
+- Continue documenting configuration changes, security tests,
+  and troubleshooting procedures.
