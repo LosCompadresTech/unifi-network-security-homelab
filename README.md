@@ -132,6 +132,34 @@ DNS, and normal internet connectivity.
 
 ## Challenges and Troubleshooting
 
+The most challenging part of this project was understanding
+the Zone Matrix and how firewall policies control traffic
+between different networks.
+
+Initially, I was confused about why my primary desktop
+could still access the UniFi management interface using
+the gateway IP address of another VLAN. After investigating,
+I realized that these gateway addresses belonged to the
+same router and that my primary desktop had permission
+to access the Gateway zone.
+
+Another challenge was restricting management access between
+two desktops connected to the same VLAN. Through research,
+documentation, and AI-assisted troubleshooting, I configured
+firewall policies that allowed my primary desktop to retain
+management access while restricting my secondary desktop.
+
+This process also helped me understand the importance of
+firewall rule order and placing specific policies above
+more general policies.
+
+If I were rebuilding my network from scratch, I would spend
+more time planning my VLAN IDs, IP addressing scheme, and
+network organization before implementing firewall policies.
+
+This project is the beginning of my hands-on networking
+experience, and there is still more for me to learn.
+
 ## Skills Demonstrated
 
 ## Future Improvements
