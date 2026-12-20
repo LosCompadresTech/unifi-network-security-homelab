@@ -62,6 +62,23 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 
 ## Zone-Based Firewall
 
+I created custom security zones to organize my VLANs according
+to their trust levels and simplify firewall policy management.
+
+Inter-VLAN communication is restricted to reduce the risk of
+lateral movement and help contain potential security incidents
+within an affected network.
+
+Instead of blocking all gateway traffic, I restricted access
+to specific administrative ports (22, 80, 443, and 8443) while
+preserving essential network services such as DNS and DHCP.
+
+Through this implementation, I also learned the importance
+of firewall policy precedence, stateful traffic inspection,
+source and destination filtering, and the principle of
+least privilege.
+![image-alt](image_url)
+
 ## Administrative Access Control
 
 ## Security Validation
