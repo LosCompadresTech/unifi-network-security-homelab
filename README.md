@@ -65,7 +65,7 @@ Networking is the foundation of IT and cybersecurity. This project allows me to 
 I created custom security zones to organize my VLANs according
 to their trust levels and simplify firewall policy management.
 
-Inter-VLAN communication is restricted to reduce the risk of
+Inter VLAN communication is restricted to reduce the risk of
 lateral movement and help contain potential security incidents
 within an affected network.
 
