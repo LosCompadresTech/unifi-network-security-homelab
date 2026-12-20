@@ -106,6 +106,20 @@ had access.
 
 ## Security Validation
 
+The purpose of testing my firewall policies was to verify
+that they were working as intended.
+
+I used the ping command to test ICMP connectivity and a web
+browser to test access to the UniFi management interface.
+
+The results confirmed that the tested management access
+restrictions were working and gave me a better understanding
+of how firewall policies affect network communication.
+
+I also wanted to ensure that the security restrictions did
+not interfere with essential network services such as DHCP,
+DNS, and normal internet connectivity.
+
 ## Challenges and Troubleshooting
 
 ## Skills Demonstrated
