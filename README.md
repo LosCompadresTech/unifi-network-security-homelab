@@ -145,7 +145,7 @@ to access the Gateway zone.
 
 Another challenge was restricting management access between
 two desktops connected to the same VLAN. Through research,
-documentation, and AI-assisted troubleshooting, I configured
+documentation, and AI assisted troubleshooting, I configured
 firewall policies that allowed my primary desktop to retain
 management access while restricting my secondary desktop.
 
@@ -157,7 +157,7 @@ If I were rebuilding my network from scratch, I would spend
 more time planning my VLAN IDs, IP addressing scheme, and
 network organization before implementing firewall policies.
 
-This project is the beginning of my hands-on networking
+This project is the beginning of my hands on networking
 experience, and there is still more for me to learn.
 
 ## Skills Demonstrated
